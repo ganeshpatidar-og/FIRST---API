@@ -1,0 +1,14 @@
+# Virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+
+# Flask environment file
+.flaskenv
+
+# VS Code settings
+.vscode/
+
+# Environment variables
+.env
