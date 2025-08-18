@@ -3,7 +3,7 @@
 A RESTful API built with **Flask**, **Flask-Smorest**, **JWT Authentication**, and **MySQL**.  
 This project provides user authentication and CRUD operations on items.
 
----
+
 
 ## ⚙️ Features
 - 🔑 User **registration, login, logout** with JWT authentication  
@@ -12,7 +12,7 @@ This project provides user authentication and CRUD operations on items.
 - 🗄️ MySQL database integration  
 - 🧾 API documentation auto-generated with **Flask-Smorest**  
 
----
+
 
 ## 📂 Project Structure
 First-Api/
@@ -32,11 +32,7 @@ First-Api/
 │── .gitignore
 │── README.md
 
-yaml
-Copy
-Edit
 
----
 
 ## 🛠️ Installation
 
@@ -45,35 +41,16 @@ Edit
 git clone https://github.com/your-username/First-Api.git
 cd First-Api
 2. Create a virtual environment
-bash
-Copy
-Edit
 python -m venv .venv
 Activate it:
+Windows (PowerShell): .venv\Scripts\Activate.ps1
 
-Windows (PowerShell):
-
-powershell
-Copy
-Edit
-.venv\Scripts\Activate.ps1
-Linux/Mac:
-
-bash
-Copy
-Edit
-source .venv/bin/activate
 3. Install dependencies
-bash
-Copy
-Edit
+
 pip install -r requirements.txt
 ⚡ Environment Variables
 Create a .env file in the project root with:
 
-ini
-Copy
-Edit
 FLASK_APP=app.py
 FLASK_ENV=development
 JWT_SECRET_KEY=your-secret-key
@@ -81,12 +58,8 @@ DB_HOST=localhost
 DB_USER=root
 DB_PASSWORD=yourpassword
 DB_NAME=firstapi
-⚠️ Never commit .env to GitHub. It’s already in .gitignore.
 
 ▶️ Run the Project
-bash
-Copy
-Edit
 flask run
 The app will be available at:
 👉 http://127.0.0.1:5000
