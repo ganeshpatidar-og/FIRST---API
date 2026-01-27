@@ -12,8 +12,6 @@ This project provides user authentication and CRUD operations on items.
 - 🗄️ MySQL database integration  
 - 🧾 API documentation auto-generated with **Flask-Smorest**  
 
-<img width="1920" height="1080" alt="Screenshot (119)" src="https://github.com/user-attachments/assets/41640516-0520-41bf-95c7-ca602b79b231" />
-
 
 ## 📂 Project Structure
 First-Api/
